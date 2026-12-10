@@ -7,7 +7,7 @@ author_profile: true
 
 ## Current work: SART IVF prediction models
 
-I lead the statistical development and validation of updated prediction models for in *vitro fertilization (IVF)* outcomes using national registry data from the **Society for Assisted Reproductive Technology (SART)**.
+I lead the statistical development and validation of updated prediction models for in *vitro fertilization (IVF)* outcomes using national registry data from the **Society for Assisted Reproductive Technology (SART)**. These models are now implemented in SART’s publicly available [IVF live birth predictor](https://www.sart.org/ivf-success/predict-my-success).
 
 ## Cardiac Resynchronization Therapy (CRT)
 - Sudesh S, Abraham WT, Cleland JG, Curtis AB, Friedman DJ, Gold MR, Kutyifa V, Linde C, Tang AS, **Olivas-Martinez A**, Inoue LYT. *Cardiac resynchronization therapy in ischemic versus nonischemic cardiomyopathy: patient-level meta-analysis of 7 randomized clinical trials.* Heart Failure. 2024;12(11):1915–24. [Article](https://www.jacc.org/doi/10.1016/j.jchf.2024.08.010)
